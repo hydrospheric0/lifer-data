@@ -1,0 +1,1 @@
+{"generatedAt":"2026-07-15T16:16:21Z","schema_version":"1","counts":{"states":24,"counties":148,"hotspots":23},"world_life_list":825,"us_life_list":551,"files":{"states":"states.json","counties":"counties.json","hotspots":"hotspots.geojson"}}
